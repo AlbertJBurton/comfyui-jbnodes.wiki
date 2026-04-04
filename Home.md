@@ -1,6 +1,6 @@
 # Welcome to the Wiki
 
-##Introduction
+## Introduction
 This is a comprehensive suite of ComfyUI nodes for simulating analog black-and-white film photography and darkroom printing processes. These nodes provide physically accurate emulations of film stocks, spectral responses, filters, darkroom enlargers, film grain, and camera characteristics.
 
 > _**Documentation is in the works; please be patient, as it takes considerable time to create high-quality documentation and examples.**_
