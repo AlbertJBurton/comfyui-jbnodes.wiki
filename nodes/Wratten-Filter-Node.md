@@ -6,9 +6,9 @@ The Wratten Filter node provides a physically accurate simulation of classic Kod
 
 Unlike standard digital color tints, which simply multiply RGB values, this node performs true spectral integration. It converts your input image into a simulated spectral power distribution, applies the exact wavelength transmission curve of the selected physical filter, and mathematically reconstructs the resulting light back into an sRGB image. This results in highly authentic color shifts and contrast changes, exactly as if you had placed a physical glass filter in front of your camera lens.
 
-In the real world, how filters are labeled is a “bad news, good news" story. The bad news is that there is no standard description for the most commonly used filters . Kodak has used two different methods, and other manufacturers use their own designations. The good news is it really doesn't matter. We settled on the Wratten designations for convenience.
+In the real world, how filters are labeled is a “bad news, good news" story. The bad news is that there is no standard description for the most commonly used filters. Kodak has used two different methods, and other manufacturers use their own designations. The good news is it really doesn't matter. We settled on the Wratten designations for convenience.
 
-![Wratten Filter Node](/images/wratten_filter_node.png)
+![Wratten Filter Node](https://github.com/user-attachments/assets/5db24047-a6c2-49b1-aa13-d10316870a78)
 
 ### Inputs
 
