@@ -1,4 +1,4 @@
-Welcome to the comfyui-jbnodes wiki!
+# Welcome to the comfyui-jbnodes Wiki!
 
 A comprehensive suite of ComfyUI nodes for simulating analog black and white film photography and darkroom printing processes. These nodes provide physically accurate emulations of film stocks, spectral responses, filters, darkroom enlargers, film grain, and camera characteristics.
 
@@ -15,4 +15,4 @@ Documentation is in the works.
 
 ## Node Usage and Tips
 
-[Wratten Filter Node](nodes/Wratten-Filter-Node.md)
+[Wratten Filter Node](/nodes/Wratten-Filter-Node)
