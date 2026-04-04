@@ -1,4 +1,4 @@
-# Welcome to the comfyui-jbnodes Wiki
+# Welcome to the Wiki
 
 This is a comprehensive suite of ComfyUI nodes for simulating analog black and white film photography and darkroom printing processes. These nodes provide physically accurate emulations of film stocks, spectral responses, filters, darkroom enlargers, film grain, and camera characteristics.
 
