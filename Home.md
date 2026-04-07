@@ -33,7 +33,7 @@ _**ComfyUI-JBNodes**_ is a comprehensive suite of ComfyUI nodes for simulating a
 ### Utility Nodes
 
 *   Color Test Chart Image:
-*   Merge RGB Channels: A utility for combining three separate channel images into a single full-color RGB image. 
+*   [Merge RGB Channels](https://github.com/AlbertJBurton/comfyui-jbnodes/wiki/Merge-RGB-Channels-Node): A utility for combining three separate channel images into a single full-color RGB image. 
 *   [Crop Film Aspect Ratio](https://github.com/AlbertJBurton/comfyui-jbnodes/wiki/Crop-Film-Aspect-Ratio-Node): A utility for cropping an input image to perfectly match the aspect ratio of a specific photographic film format.
 *   [Film Aspect Ratio](https://github.com/AlbertJBurton/comfyui-jbnodes/wiki/Film-Aspect-Ratio-Node): A utility that generates an empty latent image with dimensions that perfectly match the aspect ratio of a specific photographic film format.
 *   Grayscale Image:
