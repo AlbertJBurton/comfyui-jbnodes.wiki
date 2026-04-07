@@ -1,7 +1,7 @@
-# Welcome to the Wiki
+# Welcome to the ComfyUI-JBNodes Wiki
 
 ## Introduction
-This is a comprehensive suite of ComfyUI nodes for simulating analog black-and-white film photography and darkroom printing processes. These nodes provide physically accurate emulations of film stocks, spectral responses, filters, darkroom enlargers, film grain, and camera characteristics.
+_**ComfyUI-JBNodes**_ is a comprehensive suite of ComfyUI nodes for simulating analog black-and-white film photography and darkroom printing processes. These nodes provide physically accurate emulations of film stocks, spectral responses, filters, darkroom enlargers, film grain, and camera characteristics.
 
 > _**Documentation is in the works; please be patient, as it takes considerable time to create high-quality documentation and examples.**_
 
@@ -25,7 +25,7 @@ This is a comprehensive suite of ComfyUI nodes for simulating analog black-and-w
     *   Graded Paper Enlarger:
     *   Split Grading Enlarger:
 
-### Speciality Nodes:
+### Specialty Nodes:
 
 *   [Wratten Filter](https://github.com/AlbertJBurton/comfyui-jbnodes/wiki/Wratten-Filter-Node): This standalone node provides a physically accurate simulation of classic optical glass filters. Use this node to apply filters to an image that are not listed in the B&W Film Camera filter set.
 *   Film Grain:
