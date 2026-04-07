@@ -4,7 +4,7 @@ The **Crop Film Aspect Ratio** node is a utility for cropping an input image to 
 
 Additionally, this node outputs a `FILMFORMAT` object that can be connected to the `B&W Film Camera` node. When connected, the `B&W Film Camera` node will dynamically update its available camera and film stock options to match the selected film format.
 
-<img width="417" height="247" alt="image" src="https://github.com/user-attachments/assets/86ccfdd3-6f9e-440a-bbb7-b9c061ddf935" />
+<img width="417" height="246" alt="crop_film_aspect_ratio" src="https://github.com/user-attachments/assets/7efee5d9-b6a5-41e1-a90f-83ea3396cc49" />
 
 ## Inputs
 
