@@ -34,6 +34,6 @@ This is a comprehensive suite of ComfyUI nodes for simulating analog black-and-w
 
 *   Color Test Chart Image:
 *   Merge RGB Channels:
-*   Crop Film Aspect Ratio:
+*   [Crop Film Aspect Ratio](https://github.com/AlbertJBurton/comfyui-jbnodes/wiki/Crop-Film-Aspect-Ratio-Node): A utility for cropping an input image to perfectly match the aspect ratio of a specific photographic film format.
 *   Film Aspect Ratio:
 *   Grayscale Image:
