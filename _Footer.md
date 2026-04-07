@@ -1,0 +1,1 @@
+Copyright © 2026, Albert J. Burton. See [license](https://github.com/AlbertJBurton/comfyui-jbnodes/blob/main/LICENSE) for details.
