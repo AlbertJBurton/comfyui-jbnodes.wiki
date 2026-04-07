@@ -1,6 +1,6 @@
 # Merge RGB Channels Node
 
-The **Merge RGB Channels** node is a utility for combining three separate images into a single full-color RGB image. It does this by using the red image as the red channel, the green image as the green channel, and the blue image as the blue channel, then stacking them. 
+The **Merge RGB Channels** node is a utility for combining three separate channel images into a single full-color RGB image. It does this by using the red image as the red channel, the green image as the green channel, and the blue image as the blue channel, then stacking them. 
 
 <img width="1024" height="572" alt="recombine" src="https://github.com/user-attachments/assets/ad86106b-f2f6-4db2-a0e3-b9d8416a4327" />
 
