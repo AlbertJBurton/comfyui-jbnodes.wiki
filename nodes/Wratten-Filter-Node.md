@@ -8,7 +8,7 @@ Unlike standard digital color tints, which simply multiply RGB values, this node
 
 In the real world, how filters are labeled is a “bad news, good news" story. The bad news is that there is no standard description for the most commonly used filters. Kodak has used two different methods, and other manufacturers use their own designations. The good news is it really doesn't matter. We settled on the Wratten designations for convenience.
 
-![Wratten Filter Node](https://github.com/user-attachments/assets/5db24047-a6c2-49b1-aa13-d10316870a78)
+![Wratten Filter Node](wratten_filter_node.png)
 
 ### Inputs
 
