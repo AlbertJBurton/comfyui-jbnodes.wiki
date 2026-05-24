@@ -4,7 +4,7 @@ The **Color Test Chart Image** node is a utility for loading reference color cha
 
 This node is particularly useful for comparing the effects of different film stocks, filters, and development processes on a known, repeatable color reference. By feeding a color chart through your pipeline, you can make objective assessments of how each node transforms color and tonal values.
 
-![Color Test Chart Image Node](https://github.com/user-attachments/assets/placeholder)
+![Color Test Chart Image Node](https://github.com/user-attachments/assets/d0a99363-6dd1-4ac9-a59b-e2ef0fa3c5de)
 
 ## Inputs
 
